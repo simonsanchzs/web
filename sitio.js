@@ -138,11 +138,13 @@
   function miniatura(f){ return /^(https?:)?\//.test(f.archivo) ? f.archivo : "fotos/min/" + encodeURIComponent(f.archivo); }
   // El panel ocupa exactamente el marco de la foto; la rejilla elige las columnas y filas que dan miniaturas más grandes
   var FORMAS_PC = [[5,4],[4,5],[6,4],[7,3],[3,7],[10,2],[2,10]], GAP = 5;
-  // Zona que ocupa el collage. En móvil: todo el espacio que puede ocupar una foto; en el resto, el marco de la foto actual
+  // Zona que ocupa el collage. En móvil: todo el espacio que puede ocupar una foto; en el resto, el marco de una foto
+  // horizontal (4:3), también cuando la foto actual es vertical
   function rectPanel(){
-    return esMovil()
-      ? { left: (window.innerWidth - window.innerWidth * .95) / 2, top: 56, width: window.innerWidth * .95, height: window.innerHeight - 112 }
-      : marco.getBoundingClientRect();
+    var vw = window.innerWidth, vh = window.innerHeight;
+    if (esMovil()) return { left: vw * .025, top: 56, width: vw * .95, height: vh - 112 };
+    var w = Math.min(vw * (vw <= 960 ? .95 : .9), (vh - 112) * 4 / 3), h = w * 3 / 4;
+    return { left: (vw - w) / 2, top: (vh - h) / 2, width: w, height: h };
   }
   // Móvil: miniaturas horizontales (3:2), las más grandes posibles con al menos 2 filas; cuantas filas quepan
   function formaMovil(){
