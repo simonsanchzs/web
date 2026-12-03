@@ -56,6 +56,8 @@ body.portada{overflow:hidden}
 .pag{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:72px;display:flex;align-items:center;justify-content:center;background:none;border:0;padding:0;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .pag-ant{left:4px}.pag-sig{right:4px}
 .pag-num{position:absolute;top:8px;left:0;right:0;text-align:center;color:#fff;font-size:11px;line-height:16px;letter-spacing:.04em;pointer-events:none}
+/* Móvil: el collage va sobre blanco, sin velo gris; flechas, contador y marca de la foto actual en negro */
+@media only screen and (max-width:600px),only screen and (max-height:500px){.panel{background:#fff}.pag,.pag-num{color:#000}.rejilla button{background:#eee}.rejilla .actual{outline-color:#000}}
 
 /* Info */
 /* El bloque de texto queda centrado en el eje horizontal y vertical, con la tipografía algo mayor */
