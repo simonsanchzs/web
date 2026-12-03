@@ -53,6 +53,8 @@ section{padding-top:16px}
 .celda{position:relative;aspect-ratio:1/1;background:#eee;cursor:grab;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .celda img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .celda b{position:absolute;left:0;top:0;background:#000;color:#fff;font-size:10px;line-height:14px;font-weight:400;padding:0 5px}
+.celda .x{position:absolute;right:0;top:0;min-width:26px;height:26px;padding:0 6px;border:0;background:rgba(0,0,0,.65);color:#fff;font:inherit;font-size:14px;line-height:26px;cursor:pointer}
+.celda .x[data-seguro]{background:#c00;font-size:11px}
 .celda.sortable-ghost{opacity:.3}
 .celda.sortable-chosen{outline:2px solid #000}
 .foto.resalta{outline:3px solid #000}
@@ -71,7 +73,7 @@ ol.pasos{margin:8px 0 0 18px;font-size:13px}
   <button class="btn negro anadir" id="btnAnadir">+ Añadir fotos</button>
   <input type="file" id="archivo" accept="image/*" multiple hidden>
   <div class="vistas"><button class="btn" data-v="cuadricula">Cuadrícula</button><button class="btn" data-v="lista">Lista</button></div>
-  <p class="aviso" id="avisoVista" style="margin:0 0 12px">Mantén pulsada una foto y arrástrala para cambiar su orden. Toca una foto para editar su pie, proporción o eliminarla.</p>
+  <p class="aviso" id="avisoVista" style="margin:0 0 12px">Mantén pulsada una foto y arrástrala para cambiar su orden. Toca una foto para editar su pie o proporción, o la ✕ (dos veces) para eliminarla.</p>
   <div id="lista"></div>
   <p class="vacio" id="vacio" hidden>Todavía no hay fotos.</p>
 </section>
@@ -177,7 +179,12 @@ ol.pasos{margin:8px 0 0 18px;font-size:13px}
     if (vista === "cuadricula") {
       items.forEach(function(it, n){
         var c = document.createElement("div"); c.className = "celda"; c.dataset.id = it.id;
-        c.innerHTML = '<img alt="" draggable="false"><b></b>';
+        c.innerHTML = '<img alt="" draggable="false"><b></b><button type="button" class="x" aria-label="Eliminar foto">✕</button>';
+        c.querySelector(".x").addEventListener("click", function(e){
+          e.stopPropagation(); var x = e.currentTarget;
+          if (x.dataset.seguro) { if (it.archivo) borrar.push(it.archivo); items = items.filter(function(o){ return o !== it; }); pintar(); marcar(); }
+          else { x.dataset.seguro = "1"; x.textContent = "¿Borrar?"; setTimeout(function(){ delete x.dataset.seguro; x.textContent = "✕"; }, 3000); }
+        });
         c.querySelector("img").src = it.url;
         c.querySelector("b").textContent = (n + 1) + (it.file ? " · nueva" : "");
         c.addEventListener("click", function(){
@@ -229,7 +236,7 @@ ol.pasos{margin:8px 0 0 18px;font-size:13px}
   [].forEach.call(document.querySelectorAll(".vistas .btn"), function(b){
     b.addEventListener("click", function(){ vista = b.dataset.v; guardarVista(); pintar(); });
   });
-  if (window.Sortable) ordenable = new Sortable($("lista"), { handle: ".asa", animation: 150,
+  if (window.Sortable) ordenable = new Sortable($("lista"), { handle: ".asa", filter: ".x", preventOnFilter: false, animation: 150,
     onStart: function(){ arrastrando = true; },
     onEnd: function(){
     setTimeout(function(){ arrastrando = false; }, 50);
