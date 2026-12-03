@@ -22,10 +22,6 @@ window.CONTENIDO = {
       "pie": "Aeropuerto de Barcelona-El Prat, 9 de junio de 2026. El papa León XIV desciende del avión a su llegada a la ciudad, en el momento en que una ráfaga de viento le levanta la capa."
     },
     {
-      "archivo": "foto-1794860070682-4.jpg",
-      "pie": "Marsella, Francia, 24 de octubre de 2026. Manifestantes protestan contra el encarecimiento de la vivienda, la reforma educativa y el deterioro de los servicios públicos."
-    },
-    {
       "archivo": "foto-1794921537638-81.jpg",
       "pie": "Arc de Triomf, Barcelona, 8 de agosto de 2024. Carles Puigdemont saluda en su mitin tras regresar a Cataluña, horas antes de abandonar de nuevo el país."
     },
@@ -34,16 +30,20 @@ window.CONTENIDO = {
       "pie": "Barcelona, 2 de junio de 2026. En la Reunión Anual del Círculo de Economía, su presidenta, Teresa Garcia-Milà, pregunta cuánto falta para la llegada de Alberto Núñez Feijóo, que aparece justo detrás junto a Alejandro Fernández, también del PP."
     },
     {
+      "archivo": "foto-1794860070682-4.jpg",
+      "pie": "Marsella, Francia, 24 de octubre de 2026. Manifestantes protestan contra el encarecimiento de la vivienda, la reforma educativa y el deterioro de los servicios públicos."
+    },
+    {
       "archivo": "foto-1794860029398-15.jpg",
       "pie": "Barcelona, 11 de mayo de 2025. Joan Laporta y Hansi Flick se abrazan tras la victoria del Barça sobre el Real Madrid en el Clásico (4-3), que dejó la Liga casi sentenciada."
     },
     {
-      "archivo": "foto-1794860038130-28.jpg",
-      "pie": "Paseo de Gracia con Gran Vía, Barcelona, 6 de octubre de 2026. Carga de los Mossos d'Esquadra al final de la protesta por la vivienda."
-    },
-    {
       "archivo": "foto-1794860048137-29.jpg",
       "pie": "Museo de Historia de Barcelona, El Born, 27 de febrero de 2026. Susan Sarandon, Goya Internacional 2026, instantes antes de salir a su encuentro con el público."
+    },
+    {
+      "archivo": "foto-1794860072115-5.jpg",
+      "pie": "Plaza de Cataluña, Barcelona, 5 de octubre de 2025. Un hombre, tendido en el suelo tras caer entre las carreras y los disturbios de la manifestación por Palestina."
     },
     {
       "archivo": "foto-1795016711312-89.jpg",
@@ -58,8 +58,8 @@ window.CONTENIDO = {
       "pie": "Región de Kédougou, Senegal, noviembre de 2026. Dos dentistas de la ONG Acción Senegal atienden a la vez a dos pacientes en una sala con poca luz, ayudadas por sus frontales y con el instrumental sobre una silla a su lado."
     },
     {
-      "archivo": "foto-1794860072115-5.jpg",
-      "pie": "Plaza de Cataluña, Barcelona, 5 de octubre de 2025. Un hombre, tendido en el suelo tras caer entre las carreras y los disturbios de la manifestación por Palestina."
+      "archivo": "foto-1794860038130-28.jpg",
+      "pie": "Paseo de Gracia con Gran Vía, Barcelona, 6 de octubre de 2026. Carga de los Mossos d'Esquadra al final de la protesta por la vivienda."
     },
     {
       "archivo": "foto-1795020580943-92.jpg",
@@ -72,10 +72,6 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794927403236-82.jpg",
       "pie": "Barcelona, 16 de julio de 2025. Lamine Yamal, el día de su renovación con el FC Barcelona hasta 2031."
-    },
-    {
-      "archivo": "foto-1794860027967-18.jpg",
-      "pie": "Badalona, 17 de diciembre de 2025. Los Mossos d'Esquadra comienzan a cargar contra las personas que intentaban frenar el desalojo del antiguo instituto B9."
     },
     {
       "archivo": "foto-1795018051861-89.jpg",
@@ -96,6 +92,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794860042855-21.jpg",
       "pie": "Spotify Camp Nou, Barcelona, 18 de marzo de 2026. Lamine Yamal se dispone a lanzar el penalti que, en la última acción del primer tiempo, devolvió la ventaja al Barça (3-2) ante el Newcastle."
+    },
+    {
+      "archivo": "foto-1794860027967-18.jpg",
+      "pie": "Badalona, 17 de diciembre de 2025. Los Mossos d'Esquadra comienzan a cargar contra las personas que intentaban frenar el desalojo del antiguo instituto B9."
     },
     {
       "archivo": "foto-1794860032266-12.jpg",
@@ -210,16 +210,16 @@ window.CONTENIDO = {
       "pie": "Barcelona, 22 de mayo de 2024. Felipe VI y Pedro Sánchez, a punto de estrechar la mano de Pere Aragonès, presidente de la Generalitat en funciones, en la inauguración de la reunión anual del Círculo de Economía."
     },
     {
-      "archivo": "foto-1795465912965-104.jpg",
-      "pie": "Nara, Japón, 2025."
-    },
-    {
       "archivo": "foto-1794865067958-45.jpg",
       "pie": "Barcelona, 11 de noviembre de 2026. Desde el interior de la tienda Zara de la plaza de Cataluña, un hombre habla por teléfono mientras los piquetes de la huelga general le obligan a salir."
     },
     {
       "archivo": "foto-1794867171406-45.jpg",
       "pie": "Barcelona, 10 de mayo de 2026. Entre bengalas y humo, un seguidor del FC Barcelona con la camiseta de Ronaldinho levanta la señera en plaza de Cataluña, en la celebración de la Liga."
+    },
+    {
+      "archivo": "foto-1795465912965-104.jpg",
+      "pie": "Nara, Japón, 2025."
     },
     {
       "archivo": "foto-1794867173994-46.jpg",
