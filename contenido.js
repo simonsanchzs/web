@@ -106,6 +106,10 @@ window.CONTENIDO = {
       "pie": "Passeig de Gràcia, Barcelona, 11 de noviembre de 2026. Durante los disturbios de la noche de la huelga general, una persona entra en la tienda de Apple a través de la puerta rota, con llamas en la entrada."
     },
     {
+      "archivo": "foto-1796824746281-85.jpg",
+      "pie": "Pau Cubarsí y Erling Haaland durante el FC Barcelona-Manchester City de la Champions League. Barcelona, 8 de diciembre de 2026."
+    },
+    {
       "archivo": "foto-1795465773870-100.jpg",
       "pie": "Monte Fuji, Japón, 2025."
     },
