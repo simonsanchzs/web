@@ -106,10 +106,6 @@ window.CONTENIDO = {
       "pie": "Passeig de Gràcia, Barcelona, 11 de noviembre de 2026. Durante los disturbios de la noche de la huelga general, una persona entra en la tienda de Apple a través de la puerta rota, con llamas en la entrada."
     },
     {
-      "archivo": "foto-1796824746281-85.jpg",
-      "pie": "Pau Cubarsí y Erling Haaland durante el FC Barcelona-Manchester City de la Champions League. Barcelona, 8 de diciembre de 2026."
-    },
-    {
       "archivo": "foto-1795465773870-100.jpg",
       "pie": "Monte Fuji, Japón, 2025."
     },
@@ -128,6 +124,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794860056869-33.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes lanzan material de un restaurante contra los Mossos d'Esquadra durante los disturbios que siguieron a la protesta por la vivienda."
+    },
+    {
+      "archivo": "foto-1796824811094-153.jpg",
+      "pie": "Pau Cubarsí y Erling Haaland durante el FC Barcelona-Manchester City de la Champions League. Barcelona, 8 de diciembre de 2026."
     },
     {
       "archivo": "foto-1794860054109-23.jpg",
@@ -344,10 +344,6 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
-    },
-    {
-      "archivo": "foto-1796824811094-153.jpg",
-      "pie": "Pau Cubarsí y Erling Haaland durante el FC Barcelona-Manchester City de la Champions League. Barcelona, 8 de diciembre de 2026."
     }
   ],
   "info": [
