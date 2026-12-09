@@ -344,6 +344,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
+    },
+    {
+      "archivo": "foto-1796824811094-153.jpg",
+      "pie": "Pau Cubarsí y Erling Haaland durante el FC Barcelona-Manchester City de la Champions League. Barcelona, 8 de diciembre de 2026."
     }
   ],
   "info": [

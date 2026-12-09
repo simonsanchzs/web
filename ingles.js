@@ -107,7 +107,8 @@ window.PIES_EN = {
 "foto-1795465939996-105.jpg": "Japan, 2025.",
 "foto-1795466000000-106.jpg": "Varanasi, India, 2018.",
 "foto-1795466200000-108.jpg": "Frenkie de Jong, 2024.",
-"foto-1795557624853-109.jpg": "Fira de Barcelona, Plaza de España, 24 November 2026. Pedro Sánchez makes his way to the exit through the crowd after his speech at the PSOE rally, in the thick of the campaign for the 29 November general election. The phone screen captures the attendees' excitement at getting a picture with him."
+"foto-1795557624853-109.jpg": "Fira de Barcelona, Plaza de España, 24 November 2026. Pedro Sánchez makes his way to the exit through the crowd after his speech at the PSOE rally, in the thick of the campaign for the 29 November general election. The phone screen captures the attendees' excitement at getting a picture with him.",
+"foto-1796824811094-153.jpg": "Pau Cubarsí and Erling Haaland during the Champions League match between FC Barcelona and Manchester City. Barcelona, 8 December 2026."
 };
 
 /* Página de info en inglés (mismos bloques y líneas que en contenido.js). Si cambias el texto en español, actualiza también este. */
