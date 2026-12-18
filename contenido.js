@@ -22,10 +22,6 @@ window.CONTENIDO = {
       "pie": "Aeropuerto de Barcelona-El Prat, 9 de junio de 2026. El papa León XIV desciende del avión a su llegada a la ciudad, en el momento en que una ráfaga de viento le levanta la capa."
     },
     {
-      "archivo": "foto-1794921537638-81.jpg",
-      "pie": "Arc de Triomf, Barcelona, 8 de agosto de 2024. Carles Puigdemont saluda en su mitin tras regresar a Cataluña, horas antes de abandonar de nuevo el país."
-    },
-    {
       "archivo": "foto-1794860026886-14.jpg",
       "pie": "Barcelona, 2 de junio de 2026. En la Reunión Anual del Círculo de Economía, su presidenta, Teresa Garcia-Milà, pregunta cuánto falta para la llegada de Alberto Núñez Feijóo, que aparece justo detrás junto a Alejandro Fernández, también del PP."
     },
@@ -104,6 +100,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794860032266-12.jpg",
       "pie": "Huelga general en Barcelona, 11 de noviembre de 2026. Dos personas son inmovilizadas en el suelo por agentes de la Guardia Urbana durante los piquetes de la mañana."
+    },
+    {
+      "archivo": "foto-1794921537638-81.jpg",
+      "pie": "Arc de Triomf, Barcelona, 8 de agosto de 2024. Carles Puigdemont saluda en su mitin tras regresar a Cataluña, horas antes de abandonar de nuevo el país."
     },
     {
       "archivo": "foto-1794862351114-57.jpg",
