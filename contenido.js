@@ -347,7 +347,7 @@ window.CONTENIDO = {
     },
     {
       "archivo": "foto-1797600000000-154.jpg",
-      "pie": "Barcelona, 17 de diciembre de 2026. Carles Puigdemont toma un café tras asistir a la misa en memoria de Pasqual Maragall en el Palau de la Generalitat."
+      "pie": "Barcelona, 17 de diciembre de 2026. Carles Puigdemont toma un café a la salida de la misa en memoria de Pasqual Maragall en el Palau de la Generalitat."
     }
   ],
   "info": [
