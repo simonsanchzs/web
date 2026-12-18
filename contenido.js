@@ -344,6 +344,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
+    },
+    {
+      "archivo": "foto-1797600000000-154.jpg",
+      "pie": "Barcelona, 17 de diciembre de 2026. Carles Puigdemont toma un café tras asistir a la misa en memoria de Pasqual Maragall en el Palau de la Generalitat."
     }
   ],
   "info": [
