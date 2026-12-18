@@ -352,6 +352,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1797600100000-155.jpg",
       "pie": "Palau de la Generalitat, Barcelona, 15 de diciembre de 2026. El féretro de Pasqual Maragall, cubierto con la senyera, es sacado del coche fúnebre para entrarlo en el Palau, ante la guardia de honor de los Mossos d'Esquadra."
+    },
+    {
+      "archivo": "foto-1797600200000-156.jpg",
+      "pie": "Barcelona, 17 de diciembre de 2026. Carles Puigdemont posa para la cámara en un café, a la salida de la misa en memoria de Pasqual Maragall en el Palau de la Generalitat."
     }
   ],
   "info": [
