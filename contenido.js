@@ -34,6 +34,10 @@ window.CONTENIDO = {
       "pie": "Marsella, Francia, 24 de octubre de 2026. Manifestantes protestan contra el encarecimiento de la vivienda, la reforma educativa y el deterioro de los servicios públicos."
     },
     {
+      "archivo": "foto-1797600000000-154.jpg",
+      "pie": "Barcelona, 17 de diciembre de 2026. Carles Puigdemont toma un café a la salida de la misa en memoria de Pasqual Maragall en el Palau de la Generalitat."
+    },
+    {
       "archivo": "foto-1794860029398-15.jpg",
       "pie": "Barcelona, 11 de mayo de 2025. Joan Laporta y Hansi Flick se abrazan tras la victoria del Barça sobre el Real Madrid en el Clásico (4-3), que dejó la Liga casi sentenciada."
     },
@@ -282,6 +286,10 @@ window.CONTENIDO = {
       "pie": "Región de Kédougou, Senegal, noviembre de 2026. Una dentista de la ONG Acción Senegal extrae una muela a una paciente que, con las manos sobre la cara, se sostiene el rostro entre la tensión y los nervios."
     },
     {
+      "archivo": "foto-1797600100000-155.jpg",
+      "pie": "Palau de la Generalitat, Barcelona, 15 de diciembre de 2026. El féretro de Pasqual Maragall, cubierto con la senyera, es sacado del coche fúnebre para entrarlo en el Palau, ante la guardia de honor de los Mossos d'Esquadra."
+    },
+    {
       "archivo": "foto-1794867199923-63.jpg",
       "pie": "Barcelona, 11 de noviembre de 2025. Miembro de un grupo antiabortista que reza frente a una clínica donde se practican interrupciones voluntarias del embarazo."
     },
@@ -338,20 +346,8 @@ window.CONTENIDO = {
       "pie": "Barcelona, 12 de julio de 2026. El conseller de la Presidencia, Albert Dalmau, en su despacho del Parlament."
     },
     {
-      "archivo": "foto-1794929104118-87.jpg",
-      "pie": "L'Hospitalet de Llobregat, 2 de septiembre de 2026. Ensayo de Kurios del Cirque du Soleil."
-    },
-    {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
-    },
-    {
-      "archivo": "foto-1797600000000-154.jpg",
-      "pie": "Barcelona, 17 de diciembre de 2026. Carles Puigdemont toma un café a la salida de la misa en memoria de Pasqual Maragall en el Palau de la Generalitat."
-    },
-    {
-      "archivo": "foto-1797600100000-155.jpg",
-      "pie": "Palau de la Generalitat, Barcelona, 15 de diciembre de 2026. El féretro de Pasqual Maragall, cubierto con la senyera, es sacado del coche fúnebre para entrarlo en el Palau, ante la guardia de honor de los Mossos d'Esquadra."
     }
   ],
   "info": [
