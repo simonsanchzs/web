@@ -351,7 +351,7 @@ window.CONTENIDO = {
     },
     {
       "archivo": "foto-1797940000000-156.jpg",
-      "pie": "Barcelona, 11 de noviembre de 2026. Bomberos intervienen en los disturbios de la noche de la huelga general."
+      "pie": "Barcelona, 11 de noviembre de 2026. Al final de la noche, los bomberos apagan los fuegos de los disturbios que provocó la huelga general."
     }
   ],
   "info": [
