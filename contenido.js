@@ -343,7 +343,7 @@ window.CONTENIDO = {
     },
     {
       "archivo": "foto-1797945982889-157.jpg",
-      "pie": "Diada de Cataluña. Al final de la noche, una mujer que pasaba por allí se detiene, con una flor en la boca, a fotografiar los disturbios de la jornada."
+      "pie": "Diada de Cataluña, 11 de septiembre de 2026. Al final de la noche, una mujer que pasaba por allí se detiene, con una flor en la boca, a fotografiar los disturbios de la jornada."
     }
   ],
   "info": [
