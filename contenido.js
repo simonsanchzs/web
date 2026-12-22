@@ -348,6 +348,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
+    },
+    {
+      "archivo": "foto-1797940000000-156.jpg",
+      "pie": "Barcelona, 11 de noviembre de 2026. Bomberos intervienen en los disturbios de la noche de la huelga general."
     }
   ],
   "info": [
