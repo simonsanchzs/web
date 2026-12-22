@@ -298,6 +298,10 @@ window.CONTENIDO = {
       "pie": "Tarragona, 12 de agosto de 2026. Cientos de personas se reúnen en una explanada a la espera del eclipse solar total, en el atardecer previo a la totalidad."
     },
     {
+      "archivo": "foto-1797940000000-156.jpg",
+      "pie": "Barcelona, 11 de noviembre de 2026. Al final de la noche, los bomberos apagan los fuegos de los disturbios que provocó la huelga general."
+    },
+    {
       "archivo": "foto-1795466000000-106.jpg",
       "pie": "Varanasi, India, 2018."
     },
@@ -348,10 +352,6 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
-    },
-    {
-      "archivo": "foto-1797940000000-156.jpg",
-      "pie": "Barcelona, 11 de noviembre de 2026. Al final de la noche, los bomberos apagan los fuegos de los disturbios que provocó la huelga general."
     }
   ],
   "info": [
