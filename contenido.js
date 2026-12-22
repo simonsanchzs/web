@@ -282,6 +282,10 @@ window.CONTENIDO = {
       "pie": "Barcelona, 11 de noviembre de 2025. Miembro de un grupo antiabortista que reza frente a una clínica donde se practican interrupciones voluntarias del embarazo."
     },
     {
+      "archivo": "foto-1797945982889-157.jpg",
+      "pie": "11 de septiembre de 2026. Una mujer, con una flor en la boca, fotografía el fuego durante los disturbios que cerraron la Diada."
+    },
+    {
       "archivo": "foto-1794867202302-65.jpg",
       "pie": "Tarragona, 12 de agosto de 2026. Cientos de personas se reúnen en una explanada a la espera del eclipse solar total, en el atardecer previo a la totalidad."
     },
@@ -326,6 +330,10 @@ window.CONTENIDO = {
       "pie": "Barcelona, 11 de noviembre de 2026. Frente a la Jefatura de Policía de Via Laietana, una persona encapuchada sostiene en alto un cohete de pirotecnia, ante decenas de personas, al caer la noche de la huelga general."
     },
     {
+      "archivo": "foto-1797946172116-158.jpg",
+      "pie": "11 de septiembre de 2026. Un encapuchado lanza sillas contra las furgonetas antidisturbios de los Mossos d’Esquadra durante los disturbios de la Diada."
+    },
+    {
       "archivo": "foto-1794920905801-147.jpg",
       "pie": "Región de Kédougou, Senegal, noviembre de 2026. Enfermero encargado y único del centro de salud de uno de los poblados de la región, donde colabora la ONG Acción Senegal."
     },
@@ -334,20 +342,12 @@ window.CONTENIDO = {
       "pie": "Barcelona, 12 de julio de 2026. El conseller de la Presidencia, Albert Dalmau, en su despacho del Parlament."
     },
     {
-      "archivo": "foto-1794929096170-83.jpg",
-      "pie": "Spotify Camp Nou, Barcelona, 8 de abril de 2026. Fermín López encara una jugada entre Antoine Griezmann y Giuliano Simeone en el Barça–Atlético de cuartos de final de la Champions League."
-    },
-    {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
     },
     {
-      "archivo": "foto-1797945982889-157.jpg",
-      "pie": "11 de septiembre de 2026. Una mujer, con una flor en la boca, fotografía el fuego durante los disturbios que cerraron la Diada."
-    },
-    {
-      "archivo": "foto-1797946172116-158.jpg",
-      "pie": "11 de septiembre de 2026. Un encapuchado lanza sillas contra las furgonetas antidisturbios de los Mossos d’Esquadra durante los disturbios de la Diada."
+      "archivo": "foto-1794929096170-83.jpg",
+      "pie": "Spotify Camp Nou, Barcelona, 8 de abril de 2026. Fermín López encara una jugada entre Antoine Griezmann y Giuliano Simeone en el Barça–Atlético de cuartos de final de la Champions League."
     }
   ],
   "info": [
