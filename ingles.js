@@ -112,7 +112,7 @@ window.PIES_EN = {
 "foto-1797600000000-154.jpg": "Barcelona, 17 December 2026. Carles Puigdemont has a coffee as he leaves the memorial Mass for Pasqual Maragall at the Palau de la Generalitat.",
 "foto-1797600100000-155.jpg": "Palau de la Generalitat, Barcelona, 15 December 2026. Pasqual Maragall's coffin, draped in the Catalan flag, is taken out of the hearse to be carried into the Palau, before the Mossos d'Esquadra honour guard.",
 "foto-1797940000000-156.jpg": "Barcelona, 11 November 2026. At the end of the night, firefighters put out the blazes left by the unrest the general strike sparked.",
-"foto-1797945982889-157.jpg": "Catalonia’s National Day, the Diada, 11 September 2026. Late at night, a woman passing by stops, a flower between her lips, to photograph the day’s unrest."
+"foto-1797945982889-157.jpg": "11 September 2026. A woman with a flower between her lips photographs the fire during the unrest that brought the Diada, Catalonia’s National Day, to a close."
 };
 
 /* Página de info en inglés (mismos bloques y líneas que en contenido.js). Si cambias el texto en español, actualiza también este. */
