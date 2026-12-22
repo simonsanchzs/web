@@ -340,6 +340,10 @@ window.CONTENIDO = {
     {
       "archivo": "foto-1794929106629-88.jpg",
       "pie": "Paseo de Gracia, Barcelona, 6 de octubre de 2026. Manifestantes cargan con una valla metálica junto a contenedores en llamas, en los disturbios nocturnos posteriores a la protesta por la vivienda."
+    },
+    {
+      "archivo": "foto-1797945982889-157.jpg",
+      "pie": "Diada de Cataluña. Al final de la noche, una mujer que pasaba por allí se detiene, con una flor en la boca, a fotografiar los disturbios de la jornada."
     }
   ],
   "info": [
