@@ -258,10 +258,6 @@ window.CONTENIDO = {
       "pie": "Marsella, Francia, 24 de octubre de 2026. Un manifestante se sube al balcón de un edificio frente a la línea policial y pinta con espray símbolos anarquistas, como protesta por la difícil situación en Francia."
     },
     {
-      "archivo": "foto-1795465741443-99.jpg",
-      "pie": "Monte Fuji, Japón, 2025."
-    },
-    {
       "archivo": "foto-1794862382199-58.jpg",
       "pie": "Barcelona, 11 de noviembre de 2026. En la calle Balmes, un antidisturbio se abalanza sobre un manifestante caído en el suelo durante los disturbios de la noche de la huelga general."
     },
@@ -338,12 +334,12 @@ window.CONTENIDO = {
       "pie": "Región de Kédougou, Senegal, noviembre de 2026. Enfermero encargado y único del centro de salud de uno de los poblados de la región, donde colabora la ONG Acción Senegal."
     },
     {
-      "archivo": "foto-1794929096170-83.jpg",
-      "pie": "Spotify Camp Nou, Barcelona, 8 de abril de 2026. Fermín López encara una jugada entre Antoine Griezmann y Giuliano Simeone en el Barça–Atlético de cuartos de final de la Champions League."
-    },
-    {
       "archivo": "foto-1794929099189-85.jpg",
       "pie": "Barcelona, 12 de julio de 2026. El conseller de la Presidencia, Albert Dalmau, en su despacho del Parlament."
+    },
+    {
+      "archivo": "foto-1794929096170-83.jpg",
+      "pie": "Spotify Camp Nou, Barcelona, 8 de abril de 2026. Fermín López encara una jugada entre Antoine Griezmann y Giuliano Simeone en el Barça–Atlético de cuartos de final de la Champions League."
     },
     {
       "archivo": "foto-1794929106629-88.jpg",
