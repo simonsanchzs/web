@@ -218,10 +218,6 @@ window.CONTENIDO = {
       "pie": "Barcelona, 22 de mayo de 2024. Felipe VI y Pedro Sánchez, a punto de estrechar la mano de Pere Aragonès, presidente de la Generalitat en funciones, en la inauguración de la reunión anual del Círculo de Economía."
     },
     {
-      "archivo": "foto-1794865067958-45.jpg",
-      "pie": "Barcelona, 11 de noviembre de 2026. Desde el interior de la tienda Zara de la plaza de Cataluña, un hombre habla por teléfono mientras los piquetes de la huelga general le obligan a salir."
-    },
-    {
       "archivo": "foto-1794867171406-45.jpg",
       "pie": "Barcelona, 10 de mayo de 2026. Entre bengalas y humo, un seguidor del FC Barcelona con la camiseta de Ronaldinho levanta la señera en plaza de Cataluña, en la celebración de la Liga."
     },
