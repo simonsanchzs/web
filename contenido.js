@@ -226,10 +226,6 @@ window.CONTENIDO = {
       "pie": "Barcelona, 10 de mayo de 2026. Entre bengalas y humo, un seguidor del FC Barcelona con la camiseta de Ronaldinho levanta la señera en plaza de Cataluña, en la celebración de la Liga."
     },
     {
-      "archivo": "foto-1795465912965-104.jpg",
-      "pie": "Nara, Japón, 2025."
-    },
-    {
       "archivo": "foto-1794867173994-46.jpg",
       "pie": "Barcelona, 2025. El actor Eduard Fernández."
     },
@@ -242,7 +238,7 @@ window.CONTENIDO = {
       "pie": "Marsella, Francia, 24 de octubre de 2026. Personal médico atiende a un hombre herido tras una caída y lo traslada en una camilla durante la protesta."
     },
     {
-      "archivo": "foto-1796654617258-58.jpg",
+      "archivo": "foto-1797945103448-60.jpg",
       "pie": "Fira de Barcelona, Plaza de España, 24 de noviembre de 2026. Pedro Sánchez avanza hacia la salida entre la multitud tras su discurso en el mitin del PSOE, en plena campaña del 29-N. La pantalla del móvil refleja la euforia de los asistentes por fotografiarse con él."
     },
     {
