@@ -330,10 +330,6 @@ window.CONTENIDO = {
       "pie": "Barcelona, 11 de noviembre de 2026. Frente a la Jefatura de Policía de Via Laietana, una persona encapuchada sostiene en alto un cohete de pirotecnia, ante decenas de personas, al caer la noche de la huelga general."
     },
     {
-      "archivo": "foto-1797946172116-158.jpg",
-      "pie": "11 de septiembre de 2026. Un encapuchado lanza sillas contra las furgonetas antidisturbios de los Mossos d’Esquadra durante los disturbios de la Diada."
-    },
-    {
       "archivo": "foto-1794920905801-147.jpg",
       "pie": "Región de Kédougou, Senegal, noviembre de 2026. Enfermero encargado y único del centro de salud de uno de los poblados de la región, donde colabora la ONG Acción Senegal."
     },
